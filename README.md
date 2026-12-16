@@ -21,6 +21,16 @@
 - 🖥️ **Interactive UI**:
   - Enables playback control over saved footage.
 
+## Screenshots
+
+The data and the recording are made up.
+
+### Recording view
+
+The product list on the left; the recording starts at the moment the selected product was packed.
+
+![Recording view](Screenshots/recording-view.png)
+
 ## Technologies Used
 
 - **.NET WPF** – Main application and UI
